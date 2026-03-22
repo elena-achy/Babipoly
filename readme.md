@@ -49,6 +49,7 @@ This project currently includes:
 - HTML5
 - CSS3
 - Bootstrap 5
+- Microsoft Azure
 
 *(Future versions may include React, backend services, and multiplayer features.)*
 
